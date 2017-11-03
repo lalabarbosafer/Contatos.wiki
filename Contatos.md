@@ -1,4 +1,4 @@
-Site Oficial:[http://ieqaguaspurificadoras.com.br/](http://ieqaguaspurificadoras.com.br/)<br/>
+Site Oficial:[http://ieqaguaspurificadoras.com.br/tudo-sobre-o-detran-sc/](http://ieqaguaspurificadoras.com.br/tudo-sobre-o-detran-sc/)<br/>
 Facebook:[https://www.facebook.com/Dicas-Detran-SC-354388661645387/](https://www.facebook.com/Dicas-Detran-SC-354388661645387/)<br/>
 Twitter:[https://twitter.com/douglascavalca0](https://twitter.com/douglascavalca0)<br/>
 Instagram:[https://www.instagram.com/douglascavalcanticontato/](https://www.instagram.com/douglascavalcanticontato/)<br/>
